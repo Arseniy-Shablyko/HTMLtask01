@@ -1,0 +1,53 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+.container {
+  max-width: 1200px;
+  padding: 0 15px;
+  margin: 0 auto;
+}
+
+.header,
+.footer{
+    margin: 40px;
+    padding: 10px;
+}
+
+.navigation{
+    background-color: black;
+}
+
+.nav-links{
+    color: white;
+    text-decoration: none;
+}
+
+.main-heading2,
+.pharagraph1{
+    color: dimgray;
+    text-align: center;
+    text-decoration-line: line-through;
+    text-decoration-color: grey;
+}
+
+.span{
+    color: maroon;
+    text-decoration-line: overline;
+}
+
+.image{
+    max-width: 100%;
+    padding: 20px;
+    margin: 10px;
+}
+
+h1{
+    color: darkgoldenrod;
+}
+
+#content{
+    background-color: rgb(255, 183, 0);
+}
